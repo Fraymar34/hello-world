@@ -14,3 +14,11 @@
     cierra con `q`; traductor web
     mostraba hello-world como
     hola-mundo.
+
+## Clase 1 · Alfabetización digital
+- [x] Estructura proyecto/{docs,src,assets}
+- [x] notas.md con conceptos y ejemplos
+- [x] 3 renombres de extensión probados
+- **Cierre:** 2026-12-19 · **Tiempo real:** 1 hora ·
+- **Notas:** Aprendí a moverme por la
+- terminal, fue interesante.
